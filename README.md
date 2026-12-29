@@ -10,6 +10,8 @@ Parche gratuito que traduce al español de España la versión europea de *Ed, E
 
 El ZIP contiene solo las diferencias. No incluye el juego.
 
+También puedes verlo en su [ficha de Ya Traducido](https://yatraducido.es/juego/ed-edd-n-eddy-the-mis-edventures/).
+
 ## Qué está traducido
 
 | Parte | Estado |
